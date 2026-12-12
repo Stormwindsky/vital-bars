@@ -1,0 +1,56 @@
+# Enable or disable the thirst bar mechanic and HUD.
+vital_bars.enable_thirst (Enable Thirst Bar) bool true
+
+# Seconds between each passive hunger drain tick.
+vital_bars.hunger_tick (Hunger Drain Interval in Seconds) float 45.0 1.0 600.0
+
+# Seconds between each passive thirst drain tick.
+vital_bars.thirst_tick (Thirst Drain Interval in Seconds) float 30.0 1.0 600.0
+
+# Enable starvation and dehydration damage when bars reach zero.
+vital_bars.enable_damage (Enable Starvation and Dehydration Damage) bool true
+
+# Seconds between damage ticks when starving or dehydrated.
+vital_bars.damage_tick (Damage Interval in Seconds) float 4.0 1.0 60.0
+
+# Exhaustion threshold required to drain 1 point of hunger/thirst.
+vital_bars.exhaustion_threshold (Action Exhaustion Threshold) float 100.0 10.0 1000.0
+
+# Exhaustion added per second while sprinting / moving fast.
+vital_bars.sprint_exhaustion (Sprint Exhaustion per Second) float 4.0 0.0 50.0
+
+# Exhaustion added each time a block is dug.
+vital_bars.dig_exhaustion (Digging Exhaustion per Block) float 2.0 0.0 50.0
+
+# Enable lightweight native sprinting using the aux1 key.
+vital_bars.enable_sprint (Enable Native Sprint) bool true
+
+# Movement speed multiplier when sprinting (1.0 is normal speed).
+vital_bars.sprint_speed (Sprint Speed Multiplier) float 1.4 1.1 3.0
+
+# Minimum hunger/thirst required to be able to sprint.
+vital_bars.sprint_min_stat (Minimum Stat Required to Sprint) int 4 0 20
+
+# Enable passive health regeneration when hunger and thirst are high.
+vital_bars.enable_regen (Enable Health Regeneration) bool true
+
+# Minimum hunger and thirst required to regenerate health.
+vital_bars.regen_threshold (Regeneration Threshold) int 17 1 20
+
+# Seconds between each health regeneration tick (+1 HP).
+vital_bars.regen_tick (Regeneration Interval in Seconds) float 4.0 0.5 60.0
+
+# Exhaustion added each time 1 HP is regenerated.
+vital_bars.regen_exhaustion (Regeneration Exhaustion Cost) float 15.0 0.0 100.0
+
+# Enable shake / jitter animation on hunger and thirst bars when low.
+vital_bars.enable_hud_shake (Enable Low Stat HUD Shake) bool true
+
+# Stat value at or below which the bar starts shaking (out of 20).
+vital_bars.shake_threshold (HUD Shake Threshold) int 6 1 20
+
+# Hydration gained when drinking directly from world water while sneaking + left-clicking.
+vital_bars.world_water_gain (World Water Drink Gain) int 6 1 20
+
+# Minimum stat value (out of 20) required so neither bar has 5+ empty icons (<= 10 blocks regen).
+vital_bars.regen_min_stat (Minimum Stat Required for Regen) int 11 0 20
